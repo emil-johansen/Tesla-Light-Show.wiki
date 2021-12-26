@@ -1,1 +1,1 @@
-Welcome to the Tesla-Light-Show wiki!
+Refer to this project: https://github.com/teslamotors/light-show
